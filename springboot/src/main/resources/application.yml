@@ -1,0 +1,27 @@
+server:
+  port: 9999
+  tomcat:
+    max-connections: 30000
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/shop1?useSSL=false&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8
+    username: root
+    password: ljj200412
+  servlet:
+    multipart:
+      max-file-size: 200MB
+      max-request-size: 200MB
+
+ip: localhost
+
+# 支付宝沙箱配置
+alipay:
+  app-id: 9021000158640218 # 从支付宝开放平台获取（需要替换为实际的APPID）
+  app-private-key: MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCNLSPnLAfE1LSCGuI4xQYH71MOvmOl77k9bvlRZ6d1+Hdco1oOLV1gEL0T6Q7omVNM2y3sx7ri1DiHdJlT8kCr5vVng/Pqu/e6PG/JZbb/lTyd0jtqEoGWT66lvFr3IkVbkUTfNNxB1RW4Hq1qx0LvpY8dlnIO+j20D3Q9P8ECuhCZV75+eWxhEUwRqLwdfduEvclNoacoSATKSOhc+SMyYHH0gz6rlP32xezE4FBlwmKXFE7zdVHUcH+ntFVbHXOiKStmAWpjR/mtErUmkzjxblgQZ6sJwBUUSIkfp+xSRGYy9fZRolrbLHbp9SOMtvadn4bzxqO7R6AzP71/8Mi9AgMBAAECggEAJ5ssYWR24X+TDJUiNi8AHCXGNXKwXhM88sE5bN8Zmf0U74Zcc3HCqnrHsNhHeHXbaspqveziv1Qub8IEagqinhdzbZEVUxtcyoC+E9BXYKirktMyG/YJKPQ92P1Yv9B7iM7edYhM6qMvLrJckIJKgxT9a52TbiRCP0u+nphOO8cwyZOKjLo6JLq0ZKS/tU13OELW9cn1iyIC5+6MD0LC4J76RlS0d6E4RVFnlJX2ye68UIVNtSLrKDHesFAUaDRmOwtd8iCNvkMuuHLnERdIclt0Wq2fzpj3Snw8ghFnT6xW83UPRtgKUJ8D2DpjJMH6spQ2CUHhB14PTkE1QxMmOQKBgQC+p7woMiEZSuudIuv4LYGH3nM6v4d2FNyUrc8po+bc9zTU6Vqb9qzFxkDE7sjtJZ5JqTQKjTOhoIK0Zt8hTCm1fhFQbZIgvGhT/8eEnmXGppln8yg1pQ13LokaJumxAZAezVXLpNlHJYk5yioPXlkTVZJ+QbaUfCXGk5ALHOBDbwKBgQC9kBT/3Q52Igazl5Zb7VoGi1WRP12CAz8h45dYxtgnuBhi6Hmo97eSWf0/lxROK+41n0vdqirZdP5g7gg8xUjr5tzVS/EV7ZfCeeSUQMzSph3VC3tLrM+3/3w5Y6ZnMAQxHzpDZ5gwWuupvTXwBPhWHaebClb7io4qp6vcUi7wkwKBgQCIfMI5sHF7juQP8UEmwUUaxIiPhS/vu82R7sAA2mJay+qZhZklUDmtuFkD4sIa67RenXAxIZbV3XfUuFSCnOi7Ek5I2rgjEV5KzDDEYzUPOpNWFIAzrz5tlPX3r+XanvjS5ELIb/JQebG8mlrz96IjMj6Wfmq78AiHGXqkSf7OpwKBgDIcncCKAqGuGxFs+F2y4EKsoOE13BVboFvoG4Fnh4rwetni1Q6a9ddlnLIr0T1dFartQpQFwTAdYoXjRyAxkzZxoF1upvwCBEVwDcI3Yy4opehFEcIOnBbrHj7ZngrXQbRuqetZvnzB/Fyx3UlnNvMlAcLVt+rlVPHnw2IKA8irAoGATPtG8V3ORIojSbg7Zc8/azHua4trgj144pc5ZbCSER5vjQkand6wMfjrEVgjib9TtFuO0GvchENMOdPuyHsS9EuT9zYz478ftnpxlSyNz8VKl0PEgRRmvY/RRg8hOSyZB4pmpfn36oLtWCpezMqqJDhSD/nwkO9LMwvWPX3THgg=  # RSA2私钥（需要替换为实际的应用私钥）
+  alipay-public-key: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxD9yx+QOLMNaDjdebpQ+cAaqDX6is/ZdmHXyX7U9sJk8WNbuHms+YVtZh3Vf0xo9oqkIJ/3jlS97wUSXDhHrgSxXpP7OP0xAc3W0TR9wSn9pe43SD3YlU2ikxzTEIyUqwIeu/4X58p0zdJsKrQ7Ong2FvJifoHj+oMamo+vcp7Tc6QiWwOwey6EIXn3QAf9VGu9mSvTNTeANgZmzWByubq7ts8gyXrvpzdmDhDZPE8WeWCCUst+Z76uedxX5USdZ20wk0ompJo5sySowXrSNkcMmoto2oTeOzJlloI2jodvJt8jqHFJPL2B4As48BqMmxfv6gBlnBn28fjegsYeHpQIDAQAB  # 支付宝公钥（需要替换为实际的支付宝公钥）
+  server-url: https://openapi-sandbox.dl.alipaydev.com/gateway.do  # 沙箱环境网关
+  return-url: http://localhost:9999/orders/alipay/return  # 支付成功同步回调地址（前端端口根据实际情况调整）
+  notify-url: http://localhost:9999/orders/alipay/notify  # 支付成功异步回调地址
+  sign-type: RSA2  # 签名方式
